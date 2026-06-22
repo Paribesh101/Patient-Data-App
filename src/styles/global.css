@@ -1,0 +1,154 @@
+/* Side Navigation */
+.side-nav {
+    width: 250px;
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+    padding: 20px 0;
+  }
+  
+  .nav-header {
+    padding: 0 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .nav-header h1 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+  }
+  
+  .nav-icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+  
+  .nav-menu {
+    list-style: none;
+  }
+  
+  .nav-menu li {
+    padding: 15px 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .nav-menu li.active {
+    background-color: var(--light-gray);
+    border-left: 4px solid var(--primary-color);
+    color: var(--primary-color);
+  }
+  
+  .nav-menu li:hover {
+    background-color: var(--light-gray);
+  }
+  
+  /* Patient Card */
+  .patient-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .patient-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .patient-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .patient-details h3 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+  }
+  
+  .patient-details p {
+    color: #666;
+  }
+  
+  .patient-stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+  }
+  
+  .stat-item {
+    background-color: var(--light-gray);
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+    text-align: center;
+  }
+  
+  .stat-item h4 {
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+  }
+  
+  .stat-item p {
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+  
+  /* Visits */
+  .visits-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  
+  .visit-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: var(--shadow);
+  }
+  
+  .visit-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+  }
+  
+  .visit-card p {
+    margin-bottom: 5px;
+    color: #666;
+  }
+  
+  /* Mobile Nav */
+  @media (max-width: 992px) {
+    .side-nav {
+      width: 100%;
+      padding: 10px;
+    }
+  
+    .nav-menu {
+      display: flex;
+      overflow-x: auto;
+    }
+  
+    .nav-menu li {
+      white-space: nowrap;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .patient-card {
+      flex-direction: column;
+    }
+  
+    .patient-stats {
+      flex-direction: column;
+    }
+  }
